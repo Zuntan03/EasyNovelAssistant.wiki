@@ -6,6 +6,7 @@
 - **GPU の VRAM 容量にあったモデルと GPU レイヤー数を設定することで、より高度なモデルが数倍高速に動作します。**
 	- 私は RTX 3060 12GB 環境で `LightChatAssistant-2x7B-IQ4_XS-C8K-L33` と音声読み上げを併用しています。
 	- VRAM 8GB 環境だと `Vecteus-v1-IQ4_XS-C4K-L33` で音声読み上げと併用できそうです。
+	- VRAM 8GB 未満の環境なら `Vecteus-v1-IQ4_XS` でコンテキストサイズ上限や GPU レイヤー数を減らしてください。
 
 ### VRAM 利用状況の確認
 
