@@ -4,6 +4,8 @@
 	モデルの全層を VRAM に置くと、動作が数倍速くなります。
 	- モデルのサイズが大きいとより高度な推論になりますが、動作速度が遅くなり、 VRAM の消費量も増えます。
 - **GPU の VRAM 容量にあったモデルと GPU レイヤー数を設定することで、より高度なモデルが数倍高速に動作します。**
+	- 私は RTX 3060 12GB 環境で `LightChatAssistant-2x7B-IQ4_XS-C8K-L33` と音声読み上げを併用しています。
+	- VRAM 8GB 環境だと `Vecteus-v1-IQ4_XS-C4K-L33` で音声読み上げと併用できそうです。
 
 ### VRAM 利用状況の確認
 
@@ -40,6 +42,8 @@ Could not load text model: \EasyNovelAssistant\KoboldCpp\LightChatAssistant-Type
 - **VRAM 16GB 以上は `LightChatAssistant-TypeB-2x7B-IQ4_XS` の `L33` や、より大きな `LightChatAssistant-4x7B-IQ4_XS` で可能な範囲のレイヤー数を指定します。**
 	- 量子化レベルは `IQ4_XS` が今の安牌っぽいです。
 	- より規模の大きいモデルを選ぶよりも、すべての GPU レイヤーを VRAM に載せたほうが満足度が高くなりがちです。
+
+**`モデル` メニューの `コンテキストサイズ上限` を引き上げると、より長い文章の入力と生成を扱えますが、GPU レイヤー数に応じて消費 VRAM が増えます。**
 
 GPU レイヤーを減らして VRAM 消費を抑えると、[EasySdxlWebUi](https://github.com/Zuntan03/EasySdxlWebUi) の forge による画像生成と[同時に利用できます](https://twitter.com/Zuntan03/status/1786165587573715394)。  
 文章と画像の生成待ち時間を、交互に生成物を確認することで解消できます。  
